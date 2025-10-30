@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "FreeLanceConnect",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}
